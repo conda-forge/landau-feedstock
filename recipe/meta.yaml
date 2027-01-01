@@ -1,5 +1,5 @@
 {% set name = "landau" %}
-{% set version = "1.20.1" %}
+{% set version = "1.21.0" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/landau-{{ version }}.tar.gz
-  sha256: a5a3ec7f88920c7e04fc081c4349494910c2b4582e3ed093ca7596d8ecc70267
+  sha256: f3f8c7da6e64bff9196661bca38b3963d858f241d2210de3b23de5512662970a
 
 build:
   noarch: python
